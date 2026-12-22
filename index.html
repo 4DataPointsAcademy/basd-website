@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BASD Enterprises Inc. | Construction Company in Pittsburgh, PA</title>
+<meta name="claude:search" content="Website for a Pittsburgh-area construction company covering residential, commercial and industrial construction, multifamily unit turns and construction consulting. Visitors watch a video hero, scroll a blueprint-to-building sequence and request an estimate through a two-step form. Dark steel and copper contractor site.">
+<meta name="description" content="BASD Enterprises Inc. is a full-service construction company in New Kensington, PA serving Greater Pittsburgh: residential, commercial and industrial construction, multifamily unit turns and construction consulting.">
+<link rel="canonical" href="https://basd-inc.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GeneralContractor","name":"BASD Enterprises Inc.","url":"https://basd-inc.com/","telephone":"+1-724-269-2342","email":"bstevenson@basd-inc.com","address":{"@type":"PostalAddress","streetAddress":"4034 Greenwood Rd, Suite C","addressLocality":"New Kensington","addressRegion":"PA","postalCode":"15068","addressCountry":"US"},"areaServed":{"@type":"Place","name":"Greater Pittsburgh, PA"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Residential construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Commercial construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Industrial construction"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Multifamily unit turns"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Construction consulting"}}]}</script>
+<style>
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#1a1c1d url(img/site-sm.webp) center/cover;overflow:hidden}
+@media (min-width:961px){.hero{background-image:url(img/site.webp)}}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(1.12) saturate(1.06)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,14,15,.82) 0%,rgba(12,14,15,.55) 34%,rgba(12,14,15,0) 62%),linear-gradient(0deg,rgba(12,14,15,.55),rgba(12,14,15,0) 32%)}
+.hero .wrap{position:relative;z-index:2;padding-top:calc(var(--nav) + 28px);padding-bottom:clamp(64px,11vh,120px);width:100%}
+.hero h1{font-size:clamp(44px,5.6vw,84px);font-weight:700;text-transform:uppercase;margin:16px 0 20px;max-width:15ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero h1 span{display:block;color:var(--copper);font-size:.64em;margin-top:.22em}
+.hero .lede{color:#f1eee7;max-width:34ch;font-weight:500;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.hero .eyebrow{color:#f0c98f}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.vctl{position:absolute;z-index:3;right:max(5vw,20px);bottom:28px;width:48px;height:48px;border:2px solid rgba(255,255,255,.75);background:rgba(0,0,0,.35);color:#fff;font:700 16px Manrope;cursor:pointer;display:grid;place-items:center}
+.vctl[hidden]{display:none}
+.cue{position:absolute;z-index:2;left:50%;bottom:30px;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:14px;transform:translateX(-50%)}
+.cue::after{content:"";position:absolute;left:50%;top:8px;width:3px;height:8px;background:var(--copper);transform:translateX(-50%);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:translate(-50%,0)}40%{opacity:1}100%{opacity:0;transform:translate(-50%,14px)}}
+
+/* credibility */
+.cred{border-bottom:1px solid var(--line)}
+.cred .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.cred div{padding:34px 28px 34px 0;border-right:1px solid var(--line)}
+.cred div+div{padding-left:28px}.cred div:last-child{border:0}
+.cred b{display:block;font:700 26px/1.15 Manrope;color:#fff;margin-bottom:6px;letter-spacing:-.3px}
+.cred b.num{font:700 52px/1 "Barlow Condensed";color:var(--copper)}
+.cred span{font-size:15px;color:var(--muted-dk);line-height:1.5;display:block}
+
+/* signature sequence */
+.seq{position:relative;background:#0e1113}
+.seq .stage{height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,32fr) minmax(0,68fr);align-items:center;gap:clamp(28px,3.5vw,56px);max-width:1440px;margin:0 auto;padding:calc(var(--nav) + 10px) max(4vw,20px) 36px}
+.chapters{position:relative;min-height:280px}
+.ch{position:absolute;inset:0;opacity:0;visibility:hidden}
+.ch.on{opacity:1;visibility:visible}
+.ch .eyebrow{margin-bottom:14px}
+.ch h2{font-size:clamp(36px,3.8vw,56px);margin-bottom:16px;color:#fff}
+.ch p{color:var(--muted-dk);font-size:17px}
+.rail{display:flex;gap:8px;margin-top:26px;max-width:320px}
+.rail i{height:3px;flex:1;background:rgba(255,255,255,.16);transition:background .3s}
+.rail i.on{background:var(--copper)}
+.rail-l{display:flex;justify-content:space-between;max-width:320px;font:700 12px Manrope;color:#8d9296;margin-top:8px;letter-spacing:1px}
+.viz{position:relative;aspect-ratio:2688/1520;width:100%;overflow:hidden;background:#0c1830;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.viz .lay{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0}
+.viz svg{position:absolute;inset:0;width:100%;height:100%}
+.bp{fill:none;stroke:#bcd6f0;stroke-width:2.2;stroke-linejoin:round}
+.gridl{stroke:rgba(188,214,240,.1);stroke-width:1}
+.seq .tag{bottom:12px;right:12px}
+.seq-static{display:none}
+.no-anim .seq .stage{display:none}
+.no-anim .seq-static{display:block;padding:clamp(72px,9vw,120px) 0}
+.seq-static article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:center;margin-bottom:56px}
+.seq-static img{width:100%;aspect-ratio:2688/1520;object-fit:cover}
+.seq-static h2{font-size:clamp(32px,3.6vw,48px);color:#fff;margin:12px 0}
+
+/* services */
+.panels{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.panel{position:relative;grid-column:span 2;min-height:420px;overflow:hidden;color:#fff;text-decoration:none;display:flex;align-items:flex-end;background:var(--carbon)}
+.panel.div{grid-column:span 3;min-height:500px}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.panel:hover img,.panel:focus-visible img{transform:scale(1.06)}
+.panel::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,12,13,.94) 0%,rgba(10,12,13,.62) 38%,rgba(10,12,13,0) 72%)}
+.panel .in{position:relative;z-index:2;padding:28px 28px 30px}
+.panel h3{color:#fff;font-size:clamp(21px,1.8vw,26px);margin:8px 0 8px}
+.panel p{font-size:15.5px;color:#ebe7de;margin-bottom:14px;line-height:1.55}
+.panel .go{font:700 15px Manrope;color:var(--copper);border-bottom:2px solid currentColor;padding-bottom:2px}
+.panel .badge{position:absolute;left:28px;top:24px;z-index:3;font:800 11px Manrope;letter-spacing:1.6px;text-transform:uppercase;background:var(--copper);color:#16130e;padding:6px 10px}
+
+/* divisions band */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:600px}
+.split .img{position:relative;overflow:hidden;min-height:360px}.split .img img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;top:-7%}
+.split .txt{padding:clamp(48px,6vw,96px) max(5vw,24px);display:flex;flex-direction:column;justify-content:center}
+.split h2{margin:14px 0 18px}
+.split ul{list-style:none;padding:0;margin:4px 0 28px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.split li{padding-left:20px;position:relative;font-size:16px;font-weight:600}.split li::before{content:"";position:absolute;left:0;top:.75em;width:10px;height:2px;background:var(--copper-dk)}
+.split.flip .img{order:2}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:52px;position:relative}
+.steps svg{position:absolute;left:23px;right:0;top:22px;width:calc(100% - 46px);height:4px;overflow:visible}
+.steps line{stroke:var(--copper);stroke-width:2;stroke-dasharray:6 6}
+.step{position:relative;padding-right:24px}
+.step .n{width:46px;height:46px;border:2px solid var(--copper);display:grid;place-items:center;font:700 20px "Barlow Condensed";background:var(--carbon);color:var(--copper);position:relative;z-index:1}
+.step h3{color:#fff;margin:20px 0 8px}
+.step p{font-size:15.5px;color:var(--muted-dk);margin:0}
+
+/* testimonials */
+.qgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.qgrid figure{margin:0;background:#fff;border:1px solid #d8d3c7;padding:28px 24px;display:flex;flex-direction:column}
+.qgrid blockquote{margin:0 0 20px;font-size:16px;line-height:1.65;flex:1}
+.qgrid blockquote::before{content:"\201C";display:block;font:700 56px/.6 "Barlow Condensed";color:var(--copper);margin:12px 0 10px}
+.qgrid figcaption{font:700 13px Manrope;letter-spacing:1.4px;text-transform:uppercase;color:var(--steel)}
+
+/* leadership */
+.lead{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,90px);align-items:center}
+.lead .ph,.lead .leadimg{aspect-ratio:4/5}.lead .leadimg{overflow:hidden}.lead .leadimg img{width:100%;height:100%;object-fit:cover;display:block}
+.lead h3{font-size:26px;margin:26px 0 4px}
+.lead .role{font-weight:700;color:var(--copper);margin-bottom:18px}
+.lead blockquote{margin:24px 0 0;padding-left:20px;border-left:3px solid var(--copper);font:600 20px/1.45 Manrope;max-width:40ch}
+
+/* before/after */
+.ba{position:relative;aspect-ratio:2688/1520;overflow:hidden;--pos:50%;user-select:none;touch-action:pan-y}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--pos))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;background:#fff;transform:translateX(-1.5px);pointer-events:none;z-index:3}
+.ba .handle::after{content:"◀ ▶";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#fff;color:var(--carbon);font:800 12px Manrope;padding:12px 10px;white-space:nowrap;box-shadow:0 4px 20px rgba(0,0,0,.35)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+.ba input:focus-visible+.handle{outline:3px solid var(--copper)}
+.ba .lab{position:absolute;top:14px;z-index:2;font:800 12px Manrope;letter-spacing:1.4px;text-transform:uppercase;background:rgba(0,0,0,.6);color:#fff;padding:6px 10px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
+.contact .big{font:700 36px "Barlow Condensed";display:block;margin:22px 0 4px;text-decoration:none}
+.contact .info a{font-weight:700}
+
+@media (max-width:1020px){
+ .cred .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .cred div,.cred div+div{padding:24px 16px 24px 0;border-right:0;border-bottom:1px solid var(--line)}
+ .cred div:nth-child(even){padding-left:16px;border-left:1px solid var(--line)}
+ .cred b{font-size:19px}.cred b.num{font-size:40px}.cred span{font-size:14px}
+ .seq .stage{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;gap:22px;padding-top:calc(var(--nav) + 6px)}
+ .chapters{min-height:205px}.ch h2{font-size:clamp(30px,8vw,40px);margin-bottom:10px}.ch p{font-size:15.5px}
+ .viz{order:2}
+ .seq-static article{grid-template-columns:1fr;gap:16px}
+ .panel,.panel.div{grid-column:span 6;min-height:360px}
+ .split,.lead,.contact{grid-template-columns:1fr}.split.flip .img{order:0}.split .img{min-height:300px}
+ .steps{grid-template-columns:1fr;gap:0;margin-top:32px;border-left:2px dashed var(--copper);margin-left:22px}
+ .steps svg{display:none}
+ .step{display:grid;grid-template-columns:46px 1fr;gap:4px 16px;padding:0 0 26px;margin-left:-24px}
+ .step .n{grid-row:span 2;width:44px;height:44px}
+ .step h3{margin:8px 0 2px}
+ .qgrid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;margin:0 calc(-1*max(5vw,20px));padding-inline:max(5vw,20px)}
+ .qgrid figure{flex:0 0 84%;scroll-snap-align:start}
+ .lead .ph,.lead .leadimg{aspect-ratio:1/1;max-width:360px}
+ .vctl{bottom:20px}.cue{display:none}
+}
+@media (max-width:620px){
+ .hero h1{font-size:clamp(40px,12vw,54px)}
+ .hero .wrap{padding-bottom:48px}
+ .hero::after{background:linear-gradient(0deg,rgba(12,14,15,.9) 0%,rgba(12,14,15,.7) 45%,rgba(12,14,15,.15) 75%)}
+ .split ul{grid-template-columns:1fr}
+ .panel,.panel.div{min-height:330px}.panel .in{padding:22px}
+}
+</style>
+<style>
+.nav .dd{position:relative}
+.nav .dd .sub{display:none;position:absolute;top:100%;left:-18px;min-width:270px;margin:0;padding:10px 0;list-style:none;background:rgba(20,23,25,.98);border:1px solid var(--line);border-top:3px solid var(--copper);box-shadow:0 18px 40px rgba(0,0,0,.35);z-index:60}
+.nav .dd:hover .sub,.nav .dd:focus-within .sub{display:block}
+.nav .dd .sub li{display:block}
+.nav .dd .sub a{display:block;padding:10px 20px;font-size:15px;white-space:nowrap}
+.nav .dd .sub a:hover{background:rgba(255,255,255,.06);color:#f0c98f}
+.nav .dd .sub .all{border-top:1px solid var(--line);margin-top:6px;padding-top:6px}
+.nav.open .dd .sub{display:block;position:static;border:0;box-shadow:none;background:none;padding:0 0 0 16px;min-width:0}
+.nav.open .dd .sub a{font-size:16px;padding:8px 0;color:#d8d3c8}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="BASD Enterprises Inc. home"><img src="img/logo-white.png" alt="BASD Enterprises Inc." width="263" height="56"></a>
+  <ul class="links">
+   <li class="dd"><a href="#services" aria-haspopup="true">Services <span aria-hidden="true">▾</span></a><ul class="sub" aria-label="Service pages">
+     <li><a href="residential-construction/index.html">Residential Construction</a></li>
+     <li><a href="commercial-construction/index.html">Commercial Construction</a></li>
+     <li><a href="industrial-construction/index.html">Industrial Construction</a></li>
+     <li><a href="multifamily-unit-turns/index.html">Multifamily Unit Turns</a></li>
+     <li><a href="construction-consulting/index.html">Construction Consulting</a></li>
+     <li><a href="diy-project-rescue/index.html">DIY Project Rescue</a></li>
+     <li class="all"><a href="#services">See all services</a></li>
+    </ul></li><li><a href="multifamily-unit-turns/index.html">Multifamily</a></li><li><a href="construction-consulting/index.html">Consulting</a></li><li><a href="#process">Process</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn btn-copper" href="#contact">Start Your Project</a>
+  <button class="menu" aria-label="Open menu" aria-expanded="false">☰</button>
+ </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-label="Introduction">
+ <video id="heroVideo" muted loop playsinline preload="none" poster="img/site.webp" aria-hidden="true"></video>
+ <div class="wrap">
+  <span class="eyebrow">Greater Pittsburgh · Residential · Commercial · Industrial</span>
+  <h1>The Project Has to Be Right. <span>Make Sure Your Contractor Is BASD.</span></h1>
+  <p class="lede">One accountable construction partner. From initial planning to final execution.</p>
+  <div class="ctas"><a class="btn btn-copper" href="#contact">Start Your Project</a><a class="btn btn-ghost" href="#services">View Our Work</a></div>
+ </div>
+ <button class="vctl" id="vctl" type="button" aria-label="Pause background video" aria-pressed="false" hidden>❚❚</button>
+ <span class="cue" aria-hidden="true"></span>
+</section>
+
+<section class="dark cred" aria-label="Company at a glance">
+ <div class="wrap">
+  <div><b>Residential to industrial</b><span>Homes, commercial spaces, industrial facilities and apartment communities</span></div>
+  <div><b>Full-service</b><span>Construction, maintenance and consulting under one roof</span></div>
+  <div><b>In-house + vetted</b><span>Experienced crews and approved specialty subcontractors</span></div>
+  <div><b>Greater Pittsburgh</b><span>Headquartered in New Kensington, PA</span></div>
+ </div>
+</section>
+
+<section class="seq dark" id="sequence" aria-label="From blueprint to reality">
+ <div class="stage">
+  <div>
+   <div class="chapters" aria-live="polite">
+    <div class="ch on"><span class="eyebrow">Chapter 01 · Vision</span><h2>Every Project Begins With a Vision.</h2><p>Before anything is built, we work through the plans with you: the goals, the scope, the constraints and the smartest way to get there.</p></div>
+    <div class="ch"><span class="eyebrow">Chapter 02 · Foundation</span><h2>Built on a Solid Foundation.</h2><p>Clear scopes, realistic schedules and the right trades lined up before work starts. That's what keeps a project on track.</p></div>
+    <div class="ch"><span class="eyebrow">Chapter 03 · Execution</span><h2>Precision at Every Stage.</h2><p>In-house crews and vetted specialty subcontractors, coordinated and supervised so every phase is done correctly.</p></div>
+    <div class="ch"><span class="eyebrow">Chapter 04 · Completion</span><h2>Results You Can See.</h2><p>A finished space that works the way it was meant to, delivered with clear communication from first walkthrough to closeout.</p></div>
+   </div>
+   <div class="rail" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+   <div class="rail-l" aria-hidden="true"><span>VISION</span><span>COMPLETE</span></div>
+  </div>
+  <div class="viz" role="img" aria-label="One building shown as a blueprint, a steel frame, under enclosure and completed">
+   <svg viewBox="0 0 1600 904" aria-hidden="true"><g id="grid"></g><g id="lines"><path class="bp" d="M118 575 L390 285 L640 345 L1340 500 L1340 832 L640 845 L305 842 L118 830 Z"/><path class="bp" d="M305 370 V842 M640 345 V845 M640 497 L1340 588 M640 618 L1340 676 M640 672 L1340 700 M305 490 H640 M305 620 L640 625 M305 668 L640 672 M118 660 L305 490 M118 735 L305 625 M118 860 H1340 M1380 500 V832"/></g></svg>
+   <img class="lay" data-l="1" src="img/stage1-sm.webp" srcset="img/stage1-sm.webp 960w, img/stage1.webp 1920w" sizes="(max-width:1020px) 100vw, 64vw" alt="" decoding="async" loading="lazy">
+   <img class="lay" data-l="2" src="img/stage2-sm.webp" srcset="img/stage2-sm.webp 960w, img/stage2.webp 1920w" sizes="(max-width:1020px) 100vw, 64vw" alt="" decoding="async" loading="lazy">
+   <img class="lay" data-l="3" src="img/stage3-sm.webp" srcset="img/stage3-sm.webp 960w, img/stage3.webp 1920w" sizes="(max-width:1020px) 100vw, 64vw" alt="" decoding="async" loading="lazy">
+   <img class="lay" data-l="4" src="img/stage4-sm.webp" srcset="img/stage4-sm.webp 960w, img/stage4.webp 1920w" sizes="(max-width:1020px) 100vw, 64vw" alt="" decoding="async" loading="lazy">
+  </div>
+ </div>
+ <div class="seq-static wrap" aria-label="From blueprint to reality">
+  <article><div><span class="eyebrow">Chapter 01 · Vision</span><h2>Every Project Begins With a Vision.</h2><p>Before anything is built, we work through the plans with you.</p></div><img src="img/stage1-sm.webp" alt="Blueprint of a three-story building" loading="lazy"></article>
+  <article><div><span class="eyebrow">Chapter 02 · Foundation</span><h2>Built on a Solid Foundation.</h2><p>Clear scopes, realistic schedules and the right trades lined up before work starts.</p></div><img src="img/stage2-sm.webp" alt="The building's steel frame" loading="lazy"></article>
+  <article><div><span class="eyebrow">Chapter 03 · Execution</span><h2>Precision at Every Stage.</h2><p>In-house crews and vetted specialty subcontractors, coordinated and supervised.</p></div><img src="img/stage3-sm.webp" alt="The building under enclosure" loading="lazy"></article>
+  <article><div><span class="eyebrow">Chapter 04 · Completion</span><h2>Results You Can See.</h2><p>A finished space that works the way it was meant to.</p></div><img src="img/stage4-sm.webp" alt="The completed building at dusk" loading="lazy"></article>
+ </div>
+</section>
+
+<section class="band light" id="services">
+ <div class="wrap">
+  <div class="head"><div><span class="eyebrow">What we build</span><h2>One Partner for Every Phase.</h2></div><p>Construction, maintenance and consulting from a single accountable team, scaled to the project in front of you.</p></div>
+  <div class="panels">
+   <a class="panel" href="residential-construction/index.html"><img src="img/res-sm.webp" srcset="img/res-sm.webp 800w, img/res.webp 1400w" sizes="(max-width:1020px) 100vw, 33vw" alt="Renovated brick home exterior" loading="lazy"><div class="in"><span class="eyebrow">Residential</span><h3>Residential Construction</h3><p>Custom construction, remodeling, repairs and property improvements, with clear communication from estimate to final walkthrough.</p><span class="go">Explore Residential Services</span></div></a>
+   <a class="panel" href="commercial-construction/index.html"><img src="img/com-sm.webp" srcset="img/com-sm.webp 800w, img/com.webp 1400w" sizes="(max-width:1020px) 100vw, 33vw" alt="Commercial office build-out with metal stud framing" loading="lazy"><div class="in"><span class="eyebrow">Commercial</span><h3>Commercial Construction</h3><p>Office build-outs, renovations and maintenance, planned to keep disruption to your operations as low as possible.</p><span class="go">Explore Commercial Services</span></div></a>
+   <a class="panel" href="industrial-construction/index.html"><img src="img/ind-sm.webp" srcset="img/ind-sm.webp 800w, img/ind.webp 1400w" sizes="(max-width:1020px) 100vw, 33vw" alt="Industrial facility with new steel mezzanine" loading="lazy"><div class="in"><span class="eyebrow">Industrial</span><h3>Industrial Construction</h3><p>Careful planning, practical problem-solving and vetted specialty subcontractors for complex facilities.</p><span class="go">Explore Industrial Services</span></div></a>
+   <a class="panel div" href="multifamily-unit-turns/index.html"><img src="img/mf-sm.webp" srcset="img/mf-sm.webp 800w, img/mf.webp 1400w" sizes="(max-width:1020px) 100vw, 50vw" alt="Freshly turned apartment unit with new flooring" loading="lazy"><span class="badge">Multifamily division</span><div class="in"><h3>Multifamily Unit Turns</h3><p>Outsourced unit turns and apartment renovation for owners, asset managers and property management companies, from one unit to a full portfolio.</p><span class="go">Explore Multifamily Solutions</span></div></a>
+   <a class="panel div" href="construction-consulting/index.html"><img src="img/con-sm.webp" srcset="img/con-sm.webp 800w, img/con.webp 1400w" sizes="(max-width:1020px) 100vw, 50vw" alt="Construction plans and scope of work on a table" loading="lazy"><span class="badge">Consulting division</span><div class="in"><h3>Construction Consulting</h3><p>Scope reviews, contractor bid reviews and rehab planning for investors and property owners, by Zoom nationwide or in person around Pittsburgh.</p><span class="go">Explore Consulting Services</span></div></a>
+  </div>
+ </div>
+</section>
+
+<section class="dark band" id="process">
+ <div class="wrap">
+  <div class="head"><div><span class="eyebrow">Our process</span><h2>How a BASD Project Moves.</h2></div><p>Five stages, one point of accountability, and clear communication at every handoff.</p></div>
+  <div class="steps">
+   <svg preserveAspectRatio="none" aria-hidden="true"><line id="pline" x1="0" y1="2" x2="100%" y2="2"/></svg>
+   <div class="step"><div class="n">01</div><h3>Discovery</h3><p>Understand your goals, project requirements and expectations.</p></div>
+   <div class="step"><div class="n">02</div><h3>Planning</h3><p>Evaluate the project, define the scope and set the execution strategy.</p></div>
+   <div class="step"><div class="n">03</div><h3>Coordination</h3><p>Organize resources, materials, trades and schedules.</p></div>
+   <div class="step"><div class="n">04</div><h3>Construction</h3><p>Execute the approved scope with professional project management.</p></div>
+   <div class="step"><div class="n">05</div><h3>Completion</h3><p>Review the work, resolve open items and coordinate closeout.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="split light">
+ <div class="img"><img src="img/mf-sm.webp" srcset="img/mf-sm.webp 800w, img/mf.webp 1400w" sizes="(max-width:1020px) 100vw, 50vw" alt="Apartment unit prepared for a new resident" loading="lazy"></div>
+ <div class="txt">
+  <span class="eyebrow">Multifamily division</span>
+  <h2>Turn Units Faster. Get Residents In Sooner.</h2>
+  <p>Outsourced unit-turn and apartment renovation for multifamily operators who need consistent work, clear scopes and one point of accountability, at a single property or across a portfolio.</p>
+  <ul><li>Interior painting</li><li>Flooring replacement</li><li>Drywall repairs</li><li>Kitchen and bath updates</li><li>Fixture replacement</li><li>Punch-list completion</li></ul>
+  <div class="ctas" style="margin-top:0"><a class="btn btn-line" href="multifamily-unit-turns/index.html">Request a Multifamily Proposal</a></div>
+ </div>
+</section>
+
+<section class="split flip stone">
+ <div class="img"><img src="img/con-sm.webp" srcset="img/con-sm.webp 800w, img/con.webp 1400w" sizes="(max-width:1020px) 100vw, 50vw" alt="Reviewing a scope of work against construction plans" loading="lazy"></div>
+ <div class="txt">
+  <span class="eyebrow">Consulting division</span>
+  <h2>Know What You're Building Before You Start Building It.</h2>
+  <p>Many investors start a rehab without fully understanding the scope, the costs or the construction process. BASD's consulting helps you spot problems and make better-informed decisions before work begins, by Zoom anywhere in the U.S. or in person around Pittsburgh.</p>
+  <ul><li>Scope-of-work review</li><li>Contractor bid review</li><li>Rehab planning</li><li>Budget evaluation</li><li>Construction sequencing</li><li>Scope-gap identification</li></ul>
+  <div class="ctas" style="margin-top:0"><a class="btn btn-line" href="construction-consulting/index.html">Schedule a Construction Consultation</a></div>
+  <p style="margin-top:18px;font-weight:600">Homeowner stuck on a DIY project? <a href="diy-project-rescue/index.html" style="color:var(--copper-dk);font-weight:700">Book a DIY Project Rescue call →</a></p>
+ </div>
+</section>
+
+<section class="band light" id="testimonials">
+ <div class="wrap">
+  <div class="head"><div><span class="eyebrow">What our clients say</span><h2>Experience, Clear Communication, Practical Solutions.</h2></div></div>
+  <div class="qgrid">
+   <figure><blockquote>BASD Enterprises Inc. was knowledgeable, responsive, and professional throughout the project. They took the time to understand what we needed and made the entire process much easier than expected.</blockquote><figcaption>Commercial client</figcaption></figure>
+   <figure><blockquote>We had a challenging construction issue and weren't sure what the best approach would be. BASD looked at the situation from multiple angles and came up with a practical solution that worked for us.</blockquote><figcaption>Property owner</figcaption></figure>
+   <figure><blockquote>What stood out most was their experience and willingness to help. They didn't just focus on completing the work—they made sure we understood our options and felt confident about the decisions being made.</blockquote><figcaption>Business client</figcaption></figure>
+   <figure><blockquote>BASD was dependable, communicative, and easy to work with. Having one experienced team to help coordinate the project and address unexpected issues made a real difference.</blockquote><figcaption>Residential client</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="dark band" id="about">
+ <div class="wrap lead">
+  <div class="leadimg"><img src="img/site-sm.webp" srcset="img/site-sm.webp 800w, img/site.webp 1400w" sizes="(max-width:1020px) 100vw, 40vw" alt="Construction crew at work on a job site" loading="lazy"></div>
+  <div>
+   
+   <span class="eyebrow">Leadership</span>
+   <h2 style="margin-top:14px;color:#fff">The People Behind the Project.</h2>
+   <h3 style="color:#fff">Brett Stevenson</h3>
+   <div class="role">Chief Executive Officer, BASD Enterprises Inc.</div>
+   <p>BASD Enterprises is a full-service construction company headquartered in New Kensington, Pennsylvania. The company combines construction, maintenance and consulting to help clients weigh their options, solve problems and coordinate resources, not just complete a defined scope of work.</p>
+   <p>Our mission is to deliver dependable construction, maintenance and consulting through experience, innovation and doing the work correctly, and to build relationships on trust and accountability.</p>
+   <blockquote>"The project has to be right."</blockquote>
+  </div>
+ </div>
+</section>
+
+<section class="band light" id="contact">
+ <div class="wrap contact">
+  <div class="info">
+   <span class="eyebrow">Start your project</span>
+   <h2 style="margin:14px 0 18px">Let's Talk About What You're Building.</h2>
+   <p class="lede">Two quick steps. The right person on our team follows up with you directly.</p>
+   <a class="big" href="tel:+17242692342">724-269-2342</a>
+   <p style="margin:0 0 6px"><a href="mailto:bstevenson@basd-inc.com">bstevenson@basd-inc.com</a></p>
+   <p>4034 Greenwood Rd, Suite C<br>New Kensington, PA 15068</p>
+  </div>
+  <form class="formcard" data-lead="any" novalidate>
+   <div class="steps-ind" aria-hidden="true"><span class="on"><b>1</b> Contact</span><i></i><span><b>2</b> Details</span></div>
+   <div class="fstep" data-step="1">
+    <label>Full name<input name="name" autocomplete="name" required><span class="err"></span></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err"></span></label>
+    <label class="full">Email<input name="email" type="email" autocomplete="email" required><span class="err"></span></label>
+    <fieldset class="full" style="border:0;padding:0;margin:0;display:grid;gap:8px"><legend style="font:700 14px Manrope;color:var(--steel);padding:0;margin-bottom:8px">What do you need?</legend>
+     <div class="chooser">
+      <label><input type="radio" name="category" value="construction" required> Construction estimate</label>
+      <label><input type="radio" name="category" value="multifamily"> Multifamily unit turns</label>
+      <label><input type="radio" name="category" value="consulting"> Construction consultation</label>
+     </div><span class="err"></span>
+    </fieldset>
+    <div class="factions"><button type="button" class="btn btn-copper" data-next>Continue</button><span class="opt">Step 1 of 2</span></div>
+   </div>
+   <div class="fstep" data-step="2" hidden>
+    <div class="full fstep" data-for="construction" hidden style="padding:0">
+     <label>Project type<select name="sector" required><option value="">Choose one</option><option>Residential</option><option>Commercial</option><option>Industrial</option><option>Maintenance or repairs</option></select><span class="err"></span></label>
+     <label>Project location<input name="location" placeholder="Town or address" required><span class="err"></span></label>
+     <label>Estimated budget <select name="budget"><option value="">Not sure yet</option><option>Under $25,000</option><option>$25,000–$100,000</option><option>$100,000–$500,000</option><option>$500,000+</option></select></label>
+     <label>Timeline<select name="timeline"><option value="">Choose one</option><option>As soon as possible</option><option>Within 1–3 months</option><option>3–6 months</option><option>6+ months</option><option>Just planning</option></select></label>
+     <label class="full">Describe the scope<textarea name="scope" required></textarea><span class="err"></span></label>
+    </div>
+    <div class="full fstep" data-for="multifamily" hidden style="padding:0">
+     <label>Management company<input name="company" autocomplete="organization" required><span class="err"></span></label>
+     <label>Your role<input name="role" placeholder="e.g. Regional manager"></label>
+     <label>Property name and city<input name="property" required><span class="err"></span></label>
+     <label>Units needing work<input name="units_needed" inputmode="numeric" placeholder="e.g. 8"></label>
+     <label class="full">Anticipated scope<textarea name="mf_scope" placeholder="Paint, flooring, drywall, kitchens, punch lists…"></textarea></label>
+     <p class="opt full" style="margin:0">For a full proposal with unit counts and document uploads, use the <a href="multifamily-unit-turns/index.html">multifamily proposal form</a>.</p>
+    </div>
+    <div class="full fstep" data-for="consulting" hidden style="padding:0">
+     <label>Project stage<select name="stage" required><option value="">Choose one</option><option>Evaluating a property</option><option>Under contract</option><option>Have contractor bids</option><option>Construction underway</option></select><span class="err"></span></label>
+     <label>Preferred format<select name="format"><option>Zoom (anywhere in the U.S.)</option><option>In person (Pittsburgh area)</option></select></label>
+     <label class="full">What do you need help with?<textarea name="needs" required placeholder="Scope review, bid comparison, budget check…"></textarea><span class="err"></span></label>
+     <p class="opt full" style="margin:0">To upload your scope of work and contractor bids, use the <a href="construction-consulting/index.html">consultation request page</a>.</p>
+    </div>
+    <label class="consent"><input type="checkbox" name="sms_customer_care" value="yes"><span>I agree to receive customer care text messages from BASD Enterprises Inc. about my request, appointments and project. Message frequency varies. Message and data rates may apply. Reply HELP for help or STOP to opt out. Consent is not a condition of purchase. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html#sms">Terms</a>.</span></label>
+    <label class="consent"><input type="checkbox" name="sms_marketing" value="yes"><span>I agree to receive marketing text messages from BASD Enterprises Inc. about services, offers and updates. Message frequency varies. Message and data rates may apply. Reply HELP for help or STOP to opt out. Consent is not a condition of purchase. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html#sms">Terms</a>.</span></label>
+    <p class="opt full" style="margin:4px 0 0;font-size:14px">By submitting, you agree BASD Enterprises may contact you by phone or email about this request. Texting boxes are optional.</p>
+    <div class="factions"><button type="button" class="btn btn-line" data-back>Back</button><button type="submit" class="btn btn-copper" data-submit>Request an Estimate <span class="spin" aria-hidden="true"></span></button></div>
+   </div>
+   <div class="status" tabindex="-1" role="status" hidden></div>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="dark">
+ <div class="wrap">
+  <div><img src="img/logo-white.png" alt="BASD Enterprises Inc." width="225" height="48"><p>Residential, commercial and industrial construction, multifamily unit turns and construction consulting for Greater Pittsburgh.</p><p>A P&amp;B Holdings Ventures company</p></div>
+  <div><h4>Services</h4><ul><li><a href="#services">Residential</a></li><li><a href="#services">Commercial</a></li><li><a href="#services">Industrial</a></li><li><a href="multifamily-unit-turns/index.html">Multifamily Unit Turns</a></li><li><a href="construction-consulting/index.html">Construction Consulting</a></li></ul></div>
+  <div><h4>Company</h4><ul><li><a href="#about">About</a></li><li><a href="#process">Our Process</a></li><li><a href="#testimonials">Testimonials</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div><h4>Contact</h4><ul><li><a href="tel:+17242692342">724-269-2342</a></li><li><a href="mailto:bstevenson@basd-inc.com">bstevenson@basd-inc.com</a></li><li style="color:var(--muted-dk)">4034 Greenwood Rd, Suite C<br>New Kensington, PA 15068</li><li style="color:var(--muted-dk)">Serving Greater Pittsburgh</li></ul></div>
+  <div class="legal"><span>© 2026 BASD Enterprises Inc. All rights reserved.</span><span><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms and Conditions</a></span></div>
+ </div>
+</footer>
+
+<nav class="mbar" aria-label="Quick contact"><a href="tel:+17242692342">Call</a><a href="#contact">Request Estimate</a><a href="construction-consulting/index.html">Consultation</a></nav>
+
+
+<script src="js/site.js"></script>
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script>
+addEventListener('DOMContentLoaded', () => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // hero video: larger screens only, never blocks the headline
+  const v = document.getElementById('heroVideo'), vc = document.getElementById('vctl');
+  const saver = navigator.connection && navigator.connection.saveData;
+  if (!reduce && !saver && innerWidth >= 700) {
+    v.src = 'hero.mp4'; v.preload = 'auto';
+    v.addEventListener('loadedmetadata', () => { try { v.currentTime = 3.4; } catch (e) {} }, {once: true});
+    v.play().then(() => { vc.hidden = false; }).catch(() => {});
+    vc.addEventListener('click', () => { const p = v.paused; p ? v.play() : v.pause(); vc.textContent = p ? '❚❚' : '▶'; vc.setAttribute('aria-pressed', !p); vc.setAttribute('aria-label', p ? 'Pause background video' : 'Play background video'); });
+  }
+  // before/after slider
+  const ba = document.getElementById('ba');
+  if (ba) { const r = ba.querySelector('input'); const set = () => ba.style.setProperty('--pos', r.value + '%'); r.addEventListener('input', set); set(); }
+  // blueprint grid
+  const grid = document.getElementById('grid'); let g = '';
+  for (let x = 0; x <= 1600; x += 50) g += `<line class="gridl" x1="${x}" y1="0" x2="${x}" y2="904"/>`;
+  for (let y = 0; y <= 904; y += 50) g += `<line class="gridl" x1="0" y1="${y}" x2="1600" y2="${y}"/>`;
+  grid.innerHTML = g;
+
+  const chs = [...document.querySelectorAll('.ch')], rail = document.querySelectorAll('.rail i');
+  let cur = 0;
+  const setCh = i => { if (i === cur) return; cur = i; chs.forEach((c, k) => c.classList.toggle('on', k === i)); rail.forEach((r, k) => r.classList.toggle('on', k <= i)); };
+
+  const ok = !reduce && window.gsap && window.ScrollTrigger;
+  if (!ok) { document.documentElement.classList.add('no-anim'); return; }
+  gsap.registerPlugin(ScrollTrigger);
+  const lines = document.querySelectorAll('#lines path');
+  lines.forEach(l => { const n = l.getTotalLength(); l.style.strokeDasharray = n; l.style.strokeDashoffset = n; });
+  const L = i => document.querySelector(`.lay[data-l="${i}"]`);
+  gsap.set('#grid', {opacity: 0});
+  const tl = gsap.timeline({defaults: {ease: 'none'}, scrollTrigger: {trigger: '#sequence', start: 'top top', end: () => '+=' + innerHeight * 3.4, pin: '.seq .stage', scrub: .6, anticipatePin: 1, invalidateOnRefresh: true,
+    onUpdate: s => setCh(Math.min(3, Math.max(0, Math.floor(s.progress * 4 - .04))))}});
+  tl.to('#grid', {opacity: 1, duration: .25})
+    .to(lines, {strokeDashoffset: 0, duration: .9, stagger: .05}, '<')
+    .to(L(1), {opacity: 1, duration: .5}, '-=.15')
+    .to('#lines', {opacity: .35, duration: .4}, '<')
+    .to({}, {duration: .3})
+    .to(L(2), {opacity: 1, duration: .6})
+    .to(['#lines', '#grid'], {opacity: 0, duration: .4}, '<')
+    .to({}, {duration: .35})
+    .to(L(3), {opacity: 1, duration: .6})
+    .to({}, {duration: .35})
+    .to(L(4), {opacity: 1, duration: .6})
+    .fromTo('.viz .lay', {scale: 1}, {scale: 1.045, transformOrigin: '60% 60%', duration: 1.4}, 0)
+    .fromTo('.viz .lay', {scale: 1.045}, {scale: 1, duration: .8})
+    .to({}, {duration: .25});
+  // service panels: mask reveal
+  gsap.utils.toArray('.panel').forEach((p, i) => gsap.fromTo(p, {clipPath: 'inset(14% 0% 0% 0%)'}, {clipPath: 'inset(0% 0% 0% 0%)', duration: 1.1, ease: 'power3.out', delay: (i % 3) * .08, scrollTrigger: {trigger: p, start: 'top 90%', once: true}}));
+  gsap.utils.toArray('.panel img').forEach(img => gsap.fromTo(img, {scale: 1.12}, {scale: 1, duration: 1.4, ease: 'power3.out', scrollTrigger: {trigger: img, start: 'top 90%', once: true}, clearProps: 'transform'}));
+  // display headings rise in
+  gsap.utils.toArray('.band h2, .split h2').forEach(h => gsap.from(h, {y: 34, opacity: 0, duration: .8, ease: 'power3.out', scrollTrigger: {trigger: h, start: 'top 88%', once: true}}));
+  // process line
+  gsap.fromTo('#pline', {attr: {x2: '0%'}}, {attr: {x2: '100%'}, ease: 'none', scrollTrigger: {trigger: '.steps', start: 'top 80%', end: 'bottom 55%', scrub: true}});
+  // split image parallax
+  gsap.utils.toArray('.split .img img').forEach(i => gsap.fromTo(i, {yPercent: -5}, {yPercent: 5, ease: 'none', scrollTrigger: {trigger: i.parentNode, scrub: true}}));
+  addEventListener('load', () => ScrollTrigger.refresh());
+});
+</script>
+</body>
+</html>
