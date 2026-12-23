@@ -4,7 +4,7 @@
      (construction, consulting, multifamily, diy), in Brett's CRM "P&B Holdings Ventures".
      Empty = staging: forms validate but nothing is sent, and the visitor is told so.
    - BASD_CONFIG.consultCalendarUrl / siteVisitCalendarUrl: GoHighLevel booking widget URLs. */
-window.BASD_CONFIG = Object.assign({leadEndpoints: {construction: '', consulting: '', multifamily: '', diy: ''}, consultCalendarUrl: '', siteVisitCalendarUrl: '', phone: '724-269-2342', tel: '+17242692342'}, window.BASD_CONFIG || {});
+window.BASD_CONFIG = Object.assign({leadEndpoints: {construction: 'https://services.leadconnectorhq.com/hooks/vipP8BH86xezb6O8tbJS/webhook-trigger/10408cdb-2e7a-5d86-b854-508a05b9e756', consulting: 'https://services.leadconnectorhq.com/hooks/vipP8BH86xezb6O8tbJS/webhook-trigger/6d9a72a7-944d-52b3-9543-52b06318a63c', multifamily: 'https://services.leadconnectorhq.com/hooks/vipP8BH86xezb6O8tbJS/webhook-trigger/26235fe4-7d34-53ca-9cbc-2fa8a3a457ea', diy: 'https://services.leadconnectorhq.com/hooks/vipP8BH86xezb6O8tbJS/webhook-trigger/0293fe06-33bf-5da1-91e4-937c604c4634'}, consultCalendarUrl: '', siteVisitCalendarUrl: '', phone: '724-269-2342', tel: '+17242692342'}, window.BASD_CONFIG || {});
 {
   const nav = document.querySelector('.nav');
   if (nav) {
@@ -68,10 +68,13 @@ window.BASD_CONFIG = Object.assign({leadEndpoints: {construction: '', consulting
       new FormData(form).forEach((v, k) => { if (!(v instanceof File)) data[k] = v; });
       data.sms_customer_care = data.sms_customer_care === 'yes' ? 'yes' : 'no';
       data.sms_marketing = data.sms_marketing === 'yes' ? 'yes' : 'no';
+      const svc = {svc_paint: 'Painting', svc_floor: 'Flooring', svc_drywall: 'Drywall', svc_kb: 'Kitchen and bath', svc_fixtures: 'Fixtures', svc_punch: 'Punch lists'};
+      data.services = Object.keys(svc).filter(k => data[k]).map(k => svc[k]).join(', ');
+      data.file_names = data.file_names || 'No';
       const eps = window.BASD_CONFIG.leadEndpoints || {};
       const ep = eps[data.category] || eps.construction;
       if (!ep) {
-        show({cls: 'bad', msg: `Not sent. This is a staging copy that isn't connected to BASD's CRM yet, so your request was not submitted. Please call ${window.BASD_CONFIG.phone} or email bstevenson@basd-inc.com.`});
+        show({cls: 'bad', msg: `Not sent. This is a staging copy that isn't connected to BASD's CRM yet, so your request was not submitted. Please call ${window.BASD_CONFIG.phone} or email info@basd-inc.com.`});
         return;
       }
       const btn = form.querySelector('[data-submit]');
