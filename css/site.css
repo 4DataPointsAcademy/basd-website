@@ -112,3 +112,12 @@ input:focus,select:focus,textarea:focus{border-color:var(--copper-dk);outline:2p
  .head{margin-bottom:30px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+/* job photos */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.shots.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ba figure,.shots figure{margin:0}
+.ba img,.shots img{display:block;width:100%;height:auto;object-fit:cover;aspect-ratio:4/5}.ba img{aspect-ratio:4/3}
+.ba figcaption,.shots figcaption{font:600 15px/1.45 Manrope,sans-serif;color:var(--ink);padding:10px 0 6px}
+@media (max-width:1020px){.shots,.shots.three{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.ba{grid-template-columns:1fr}.shots,.shots.three{gap:12px}}
